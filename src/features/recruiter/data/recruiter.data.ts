@@ -1,0 +1,58 @@
+import { RecruiterCardProps } from "../types/recruiter.types";
+
+export const recruitersCardData: RecruiterCardProps[] = [
+  {
+    id: "1",
+    name: "Sarah Johnson",
+    company: "TechCorp",
+    experience: 8,
+    description: "Specialized in placing senior developers at tech companies.",
+    region: "San Francisco, CA",
+    niches: ["React", "Startups"],
+  },
+  {
+    id: "2",
+    name: "Michael Lee",
+    company: "InnovateX",
+    experience: 6,
+    description: "Helping startups hire frontend and backend engineers.",
+    region: "New York, NY",
+    niches: ["Frontend", "Backend"],
+  },
+  {
+    id: "3",
+    name: "Emily Carter",
+    company: "CodeWorks",
+    experience: 10,
+    description: "Focused on senior and lead engineering roles.",
+    region: "Austin, TX",
+    niches: ["Leadership", "Enterprise"],
+  },
+  {
+    id: "4",
+    name: "Daniel Park",
+    company: "TalentHub",
+    experience: 5,
+    description: "Connecting developers with SaaS companies.",
+    region: "Seattle, WA",
+    niches: ["React", "SaaS"],
+  },
+  {
+    id: "5",
+    name: "Olivia Martinez",
+    company: "NextHire",
+    experience: 7,
+    description: "Fintech & startup hiring specialist.",
+    region: "Chicago, IL",
+    niches: ["Startups", "Backend"],
+  },
+  {
+    id: "6",
+    name: "James Wilson",
+    company: "DevConnect",
+    experience: 9,
+    description: "Global remote tech recruitment.",
+    region: "Remote",
+    niches: ["Remote", "Frontend"],
+  },
+];
